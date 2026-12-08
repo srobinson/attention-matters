@@ -1,3 +1,5 @@
+> **Archived.** This was an experiment in using mathematics for context delivery. I could not get it to work.
+
 # attention-matters
 
 A geometric memory engine built on the S³ hypersphere. Memories aren't retrieved, they're surfaced through quaternion drift, phasor interference, and Kuramoto phase coupling across dual manifolds.
